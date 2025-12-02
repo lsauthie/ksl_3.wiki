@@ -1,6 +1,4 @@
-# Aufgaben
-
-## Lektion 3
+# Lektion 3
 ## Aufgabe 
 
 ```python
