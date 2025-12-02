@@ -9,8 +9,12 @@ for i in range(4):
     rt(90)
 ```
 
-# Lektion 2
+# Lektion 2 - turtle basics
+## Aufgabe 1
+
+
 
 # Lektion 1
+Keine Aufgaben.
 
 
