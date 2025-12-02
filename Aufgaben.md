@@ -1,5 +1,27 @@
 # Lektion 3 - Schleifen (for _ in range(x):)
-## Aufgabe 
+## Aufgabe 3.1
+Zeichne einen Stern mit 6 Strahlen.
+<img width="139" height="138" alt="image" src="https://github.com/user-attachments/assets/9ae78af1-d1be-4c33-9729-5ac20240a365" />
+
+## Aufgabe 3.2
+Zeichne eine Treppe mit 5 Stufen und einem Podest oben und unten.
+<img width="321" height="113" alt="image" src="https://github.com/user-attachments/assets/3e7c43f3-4c5c-4101-8bf3-ffe5577ce1b4" />
+
+## Aufgabe 3.3
+Zeichne eine Perlenkette, die aus 18 Perlen besteht.
+<img width="206" height="188" alt="image" src="https://github.com/user-attachments/assets/b6ac7397-41c6-4b7e-8cf4-c12014d8df71" />
+
+## Aufgabe 3.4
+Zeichne eine Blume mit 6 Blättern. Überlege dir, was vor und was nach der Schleife gezeichnet werden muss.
+<img width="102" height="196" alt="image" src="https://github.com/user-attachments/assets/698864d7-2d30-45d3-a3f9-5d436d1f34d3" />
+
+## Aufgabe 3.5
+Zeichne ein regelmässig Neun-Eck. Ändere anschliessend das Programm so ab, dass du ein regelmässiges Sechseck erhältst. Kannst du ein beliebiges n-Eck zeichnen. 
+
+## Aufgabe 3.6
+Zeichne diese Schneeflocke mit 20 Zeilen oder weniger. (Die Winkel sind alles 60 Grad Winkel oder Vielfache davon, die Schneeflocke ist 200 Pixeln breit, 60 Pixeln bis zur ersten Verzweigung, dann 25 Pixels bis zur zweiten Verzweigung und dann 15 bis zur Spitze. Der Befehl back(zahl) könnte hier nützlich sein.)
+<img width="232" height="208" alt="image" src="https://github.com/user-attachments/assets/059ebdd3-f57d-4628-862b-65ba01fe6938" />
+
 
 # Lektion 2 - turtle basics
 ## Aufgabe 2.1
@@ -177,7 +199,7 @@ t.left(108)
 t.forward(79)
 t.end_fill()
 ```
-## Aufgaben 2.4
+## Aufgabe 2.4
 Zusatzaufgaben ohne Lösungen.
 
 <img width="984" height="250" alt="image" src="https://github.com/user-attachments/assets/0483d2f4-f024-4c49-b4b3-e21a64c14f97" />
