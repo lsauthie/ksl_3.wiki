@@ -135,7 +135,7 @@ while(True):
 
 ```
 
-## Aufgabe z.4
+## Aufgabe Z.4
 * Wenn du alle Aufgaben beendet hast, arbeite am Uhrenprojekt weiter (siehe Lektion 6). Entwickle eine Uhr, die die aktuelle Zeit in binärer Form darstellt. Für die Stunden gibt es 24 mögliche Werte, weshalb 5 Binärziffern erforderlich sind. Die aktiven Ziffern sollen gelb, die inaktiven grau angezeigt werden. Entsprechend verfährst du mit den Minuten und Sekunden.
 * Du kannst die Darstellung nach Belieben anpassen, sofern die Uhrzeit auf logische Weise abgelesen werden kann und das Design einen eleganten Eindruck vermittelt.
 
