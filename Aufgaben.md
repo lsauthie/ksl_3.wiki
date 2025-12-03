@@ -16,7 +16,7 @@ Entwickeln Sie einen Befehl vielecke_sicher(anzahl, seite) zum Zeichnen von rege
 
 ## Aufgabe 7.3
 Schreibe ein Programm für ein Würfelspiel, in dem der Benutzer eine Zahl zwischen 1 und 6 erraten soll. Verwende den untenstehenden Code, mit dem Python eine Zufallszahl zwischen 1 und 6 generieren kann. Das Programm soll den Benutzer darüber informieren, ob er gewonnen oder verloren hat.
-<img width="480" height="114" alt="image" src="https://github.com/user-attachments/assets/46cafcae-0469-4929-95ea-29918f40a929" />
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/46cafcae-0469-4929-95ea-29918f40a929" />
 
 ```python
 
@@ -164,7 +164,7 @@ print(str(c))
 
 ## Aufgabe 5.2
 Erstelle eine Funktion, die es ermöglicht, den Satz des Pythagoras zu berechnen; die Definition sieht folgendermassen aus:
-<img width="393" height="68" alt="image" src="https://github.com/user-attachments/assets/201035eb-4e0a-45be-bdca-9902a3bbcb30" />
+<img width="150" alt="image" src="https://github.com/user-attachments/assets/201035eb-4e0a-45be-bdca-9902a3bbcb30" />
 
 ```python
 import math as m
@@ -199,7 +199,7 @@ durchschnitt(a,b,c)
 ## Aufgabe 5.4
 * Schreibe ein Programm mit dem Modul turtle, das den Benutzer auffordert, die Länge und die Breite einzugeben, und anschließend die entsprechende Figur zeichnet.
 * Nutze den gegebenen Code zur Berechnung des Winkels x.
-<img width="459" height="93" alt="image" src="https://github.com/user-attachments/assets/de3c7f65-6639-42e1-9c2a-f437e620a413" />
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/de3c7f65-6639-42e1-9c2a-f437e620a413" />
 
 * Erweitere das Programm um einen Parameter, mit dem der Benutzer die Orientierung der Figur bestimmen kann – zum Beispiel 90 Grad, damit sie aufrecht steht.
 * Ergänze dein Programm um eine print()-Anweisung, mit der die Fläche des Rechtecks berechnet und angezeigt wird.
