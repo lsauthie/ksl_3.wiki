@@ -1,4 +1,4 @@
-# Zusätzlich
+# Zusatz
 Wenn Sie Zeit haben.
 ## Aufgabe Z.1
 * Schreibe ein Programm, das mithilfe des Moduls turtle diese optische Illusion zeichnet. Du kannst perfekte Quadrate verwenden.
