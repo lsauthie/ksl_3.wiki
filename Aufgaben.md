@@ -1,142 +1,48 @@
-# Zusatz
-Wenn Sie Zeit haben.
-## Aufgabe Z.1
-* Schreibe ein Programm, das mithilfe des Moduls turtle diese optische Illusion zeichnet. Du kannst perfekte Quadrate verwenden.
-* Kannst du die Illusion sehen?
-<img width="281" height="281" alt="image" src="https://github.com/user-attachments/assets/489bfbf3-5a8b-41c7-a2dc-8d30648ca675" />
+# Lektion 7 - if / else
 
+## Aufgabe 7.1
+Entwickeln Sie einen Befehl quadrat(seite) zum Zeichnen von Quadraten. Der Befehl soll aber nur etwas zeichnen, wenn die Seitenlänge mindestens 40 ist.
+<!--
 ```python
-from turtle import *
 
-speed(100)
-
-def quadrat(seite):
-    pendown()
-    fillcolor("black")
-    begin_fill()
-    for i in range(4):
-        fd(seite)
-        rt(90)
-    end_fill()
-    penup()
-    
-space = 10
-seite = 50
-number = 6
-
-for i in range(number):
-    for j in range(number):
-        quadrat(seite)
-        fd(seite+space)
-    bk((seite+space)*number)
-    rt(90)
-    fd(seite+space)
-    lt(90)
 ```
+-->
 
-## Aufgabe Z.2
-* Schreibe ein Programm, das mithilfe des Moduls turtle diese optische Illusion zeichnet.
-* Kannst du die Illusion sehen?
-<img width="571" height="459" alt="image" src="https://github.com/user-attachments/assets/ed66f2b1-c929-4c86-9017-4a6838979ed2" />
-
+## Aufgabe 7.2
+Entwickeln Sie einen Befehl vielecke_sicher(anzahl, seite) zum Zeichnen von regelmässigen Vielecken mit wählbarer Anzahl Ecken und wählbarer Seitenlänge. Wenn anzahl kleiner als 1 ist soll das Programm nichts tun. Wenn anzahl == 1 ist, soll das Programm "Nicht möglich" ausgeben. Wenn anzahl == 2 ist, soll das Programm "Nicht möglich" ausgeben. Wen anzahl >= 3 ist, das das Programm etwas zeichnen.
 ```python
-from turtle import *
-
-speed(100)
-
-def crown(size, number):
-    color("gray")
-    d = (ss/2 + size/2)*1.4
-    for i in range(number):
-        penup()
-        fd(d)
-        pendown()
-        dot(size)
-        penup()
-        bk(d)
-        rt(360/number)
-
-ss = 30 #size small
-sb = 100 #size big
-sx = 20 #size super small
-
-#left
-color("orange")
-dot(ss)
-
-crown(sb, 5)
-
-#right
-fd(200)
-color("orange")
-dot(ss)
-
-crown(sx, 8)
-hideturtle()
-```
-
-## Aufgabe Z.3
-* Überlege, wie du die bisher gelernten Konzepte anwenden kannst, um diese Uhr grafisch darzustellen.
-* Mit dem folgenden Code können die Stunden, Minuten und Sekunden ausgelesen und in Variablen gespeichert werden.
-<img width="713" height="168" alt="image" src="https://github.com/user-attachments/assets/c15cb2f4-7985-4887-aeb1-a4dc4a619b91" />
-
-* Mit dem folgenden Code wird eine Endlosschleife erstellt, die sich alle fünf Sekunden wiederholt.
-<img width="478" height="178" alt="image" src="https://github.com/user-attachments/assets/893e2a4c-802e-4a49-8a2c-8b6a11524327" />
-
-```python
-from datetime import datetime
-from turtle import *
-
-speed(0)
-hideturtle()
-
-while(True):
-    import time
-    now_s = datetime.now().second #0-59 seconds
-    now_m = datetime.now().minute #0-59 minutes
-    now_h = datetime.now().hour%12 #0-11 hours
-    print("Stunde:", now_h, " Minute:", now_m, "Sekunde:", now_s )
-    clear()
-    
-    pensize(3)
-    color("black")
-    circle(100)
-    left(90)
-    
-    penup()
-    fd(100)
-    pendown()
-    
-    color("red")
-    right(now_s * 6)
-    fd(80)
-    dot(20)
-    back(80)
-    left(now_s * 6)
-    
-    color("black")
-    right(now_m * 6)
-    fd(80)
-    back(80)
-    left(now_m * 6)
-    pensize(6)
-    right(now_h * 30)
-    fd(40)
-    back(40)
-    left(now_h * 30)
-    
-    penup()
-    back(100)
-    pendown()
-    
-    right(90)
-    time.sleep(5)
-    
 
 ```
 
-## Aufgabe Z.4
+## Aufgabe 7.3
+Schreibe ein Programm für ein Würfelspiel, in dem der Benutzer eine Zahl zwischen 1 und 6 erraten soll. Verwende den untenstehenden Code, mit dem Python eine Zufallszahl zwischen 1 und 6 generieren kann. Das Programm soll den Benutzer darüber informieren, ob er gewonnen oder verloren hat.
+<img width="480" height="114" alt="image" src="https://github.com/user-attachments/assets/46cafcae-0469-4929-95ea-29918f40a929" />
 
+```python
+
+```
+
+## Aufgabe 7.4
+Erstelle ein Programm, das den Benutzer darüber informiert, ob eine Person – anhand ihres Vornamens – der Lehrer („Ludovic“), der Direktor („Andrea“) oder ein Schüler ist.
+```python
+
+```
+
+## Aufgabe 7.5
+* Schreiben Sie ein Programm, mit dem festgestellt werden kann, ob eine Zahl zwischen 25 und 100 (einschließlich) liegt.
+* Schreib eine zweite Variant.
+```python
+
+```
+
+## Aufgabe 7.6
+Entwickle ein Spiel, das drei Fragen mit zwei möglichen Antworten stellt. Das Programm zählt die Anzahl der richtigen Antworten in einer Variablen. Nach Beendigung des Spiels erhält der Spieler seine Punktzahl.
+```python
+
+```
+
+## Aufgabe 7.7
+Erstelle ein Programm, das für zwei vom Benutzer eingegebene Werte die Ergebnisse aller logischen Operatoren berechnet und ausgibt. Verwende dabei die zuvor behandelte Liste.
 ```python
 
 ```
