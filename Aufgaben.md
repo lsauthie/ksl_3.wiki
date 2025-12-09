@@ -2,16 +2,50 @@
 
 ## Aufgabe 7.1
 Entwickeln Sie einen Befehl quadrat(seite) zum Zeichnen von Quadraten. Der Befehl soll aber nur etwas zeichnen, wenn die Seitenlänge mindestens 40 ist.
-<!--
-```python
 
+```python
+from turtle import *
+
+def quadrat(seite):
+    for i in range(4):
+        fd(seite)
+        rt(90)
+        
+seite = int(input("Was ist die Länge: "))
+
+if seite >= 40:
+    quadrat(seite)
+
+print("Fertig")
 ```
--->
+
 
 ## Aufgabe 7.2
-Entwickeln Sie einen Befehl vielecke_sicher(anzahl, seite) zum Zeichnen von regelmässigen Vielecken mit wählbarer Anzahl Ecken und wählbarer Seitenlänge. Wenn anzahl kleiner als 1 ist soll das Programm nichts tun. Wenn anzahl == 1 ist, soll das Programm "Nicht möglich" ausgeben. Wenn anzahl == 2 ist, soll das Programm "Nicht möglich" ausgeben. Wen anzahl >= 3 ist, das das Programm etwas zeichnen.
-```python
+Entwickeln Sie einen Befehl vielecke_sicher(anzahl, seite) zum Zeichnen von regelmässigen Vielecken mit wählbarer Anzahl Ecken und wählbarer Seitenlänge. Wenn Anzahl kleiner als 1 ist soll das Programm nichts tun. Wenn anzahl == 1 ist, soll das Programm "Nicht möglich" ausgeben. Wenn anzahl == 2 ist, soll das Programm "Nicht möglich" ausgeben. Wen anzahl >= 3 ist, das das Programm etwas zeichnen.
 
+```python
+from turtle import *
+
+speed(100)
+
+def vielecke_sicher(anzahl, seite):
+    for i in range(anzahl):
+        fd(seite)
+        rt(360/anzahl)
+        
+seite = 100
+anz = int(input("Wieviel Ecken: "))
+
+if anz == 1:
+    print("Nicht möglich")
+elif anz == 2:
+    print("Nicht möglich")
+elif anz >= 3:
+    vielecke_sicher(anz, seite)
+else:
+    print("Nichts tun")
+    
+print("Fertig")
 ```
 
 ## Aufgabe 7.3
@@ -19,32 +53,84 @@ Schreibe ein Programm für ein Würfelspiel, in dem der Benutzer eine Zahl zwisc
 <img width="200" alt="image" src="https://github.com/user-attachments/assets/46cafcae-0469-4929-95ea-29918f40a929" />
 
 ```python
+import random
 
+dice = random.randint(1,6)
+
+wahl = int(input("Was ist dein Wahl: "))
+
+if wahl == dice:
+    print("Du hast gewonnen!")
+elif wahl < 6:
+    print("Kann nich sein")
+else:
+    print("Verloren, das Ergebnis war: ", dice)
 ```
 
 ## Aufgabe 7.4
 Erstelle ein Programm, das den Benutzer darüber informiert, ob eine Person – anhand ihres Vornamens – der Lehrer („Ludovic“), der Direktor („Andrea“) oder ein Schüler ist.
 ```python
+name = input("Was ist deine Name: ")
 
+if name == "Ludovic":
+    print("Du bist der Lehrer")
+elif name == "Andrea":
+    print("Du bist der Rektor")
+else:
+    print("Du bist ein Student")
 ```
 
 ## Aufgabe 7.5
-* Schreiben Sie ein Programm, mit dem festgestellt werden kann, ob eine Zahl zwischen 25 und 100 (einschließlich) liegt.
+* Schreiben Sie ein Programm, mit dem festgestellt werden kann, ob eine Zahl zwischen 25 und 100 (einschliesslich) liegt.
 * Schreib eine zweite Variant.
 ```python
+zahl = int(input("Gib mir eine Zahl: "))
 
+#Variant 1
+if zahl < 25:
+    print("Kleiner als 25")
+elif zahl > 100:
+    print("Gösser als 100")
+else:
+    print("Zwischen 25 und 100")
+    
+#Variant 2
+if zahl >= 25:
+    if zahl <= 100:
+        print("Zwischen 25 und 100")
+    else:
+        print("Ausserhalb")
+else:
+    print("Ausserhalb")
+    
+#Variant 3
+if zahl >= 25 and zahl <= 100:
+    print("Zwischen 25 und 100")
+else:
+    print("Ausserhabl")
 ```
 
 ## Aufgabe 7.6
 Entwickle ein Spiel, das drei Fragen mit zwei möglichen Antworten stellt. Das Programm zählt die Anzahl der richtigen Antworten in einer Variablen. Nach Beendigung des Spiels erhält der Spieler seine Punktzahl.
 ```python
+punkt = 0
 
-```
+frage1 = input("Wo Leben Schweizer: [0] Schweiz oder [1] Frankreisch? ")
 
-## Aufgabe 7.7
-Erstelle ein Programm, das für zwei vom Benutzer eingegebene Werte die Ergebnisse aller logischen Operatoren berechnet und ausgibt. Verwende dabei die zuvor behandelte Liste.
-```python
+if int(frage1) == 0:
+    punkt = punkt + 1
+    
+frage2 = input("Die Erde ist Flach: [0] ja oder [1] nein? ")
 
+if int(frage2) == 1:
+    punkt = punkt + 1
+    
+frage3 = input("Zürich hat mehr als 2*10^6 Einwohnern: [0] Richtig oder [1] Falsch? ")
+
+if int(frage2) == 1:
+    punkt = punkt + 1
+    
+print("Du hast so viel Punbten gemacht: ", punkt)
 ```
 
 # Lektion 6 - Dynamische Variablen
