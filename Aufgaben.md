@@ -1,3 +1,7 @@
+# Lektion 8 - Wiederholung
+
+15.12.2025: Keine neue Aufgaben.
+
 # Lektion 7 - if / else
 
 ## Aufgabe 7.1
