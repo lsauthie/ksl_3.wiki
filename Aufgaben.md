@@ -123,7 +123,7 @@ wahl = int(input("Was ist dein Wahl: "))
 
 if wahl == dice:
     print("Du hast gewonnen!")
-elif wahl > 6:
+elif wahl > 6 or wahl == 0:
     print("Kann nicht sein")
 else:
     print("Verloren, das Ergebnis war: ", dice)
