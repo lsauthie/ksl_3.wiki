@@ -124,7 +124,7 @@ wahl = int(input("Was ist dein Wahl: "))
 if wahl == dice:
     print("Du hast gewonnen!")
 elif wahl > 6:
-    print("Kann nich sein")
+    print("Kann nicht sein")
 else:
     print("Verloren, das Ergebnis war: ", dice)
 ```
