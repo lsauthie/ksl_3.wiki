@@ -37,7 +37,28 @@ Verwende dein bisheriges Wissen, um Quadrate ineinander zu verschachteln. Defini
 
 ## Aufgabe 8.8
 
-Schwierig: Schreibe eine Funktion istPrim(n), welche mit einer while-Schleife überprüft, ob n eine Primzahl ist. Du kannst dazu den Ganzzahl-Divisions-Operator // verwenden - er liefert dir das Resultat einer Division ohne Dezimalstellen resp. ohne den Rest: 13//4=3 
+Schwierig: Schreibe eine Funktion istPrim(n), welche mit einer while-Schleife überprüft, ob n eine Primzahl ist. Du kannst dazu den Ganzzahl-Divisions-Operator // verwenden - er liefert dir das Resultat einer Division ohne Dezimalstellen resp. ohne den Rest: 13//4=3
+
+<!--
+```python
+def prime(n):
+    gefunden = 0
+    
+    for i in range(2,n):
+        check = n/i - n//i
+        if check == 0:
+            gefunden = i
+            break
+        
+    if gefunden == 0:
+        print(str(number), " is prime")
+    else:
+        print(str(number), " can be devided by ", str(yes))
+
+number = 7
+prime(number)
+```
+-->
 
 # Lektion 7 - if / else
 
