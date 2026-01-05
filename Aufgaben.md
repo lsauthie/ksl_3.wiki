@@ -12,7 +12,7 @@ Erstelle ein Programm, das für eine vom Benutzer eingegebene Quadratzahl die Qu
 Erstelle eine Funktion, die die Fibonacci-Reihe bis zum angegebenen Parameter ausgibt, zum Beispiel fib(6) = 1 1 2 3 5 8.
 
 ## Aufgabe 8.4 
-Erstelle eine Funktion, die drei Zahlen vergleicht. Der Benutzer soll drei Zahlen zwischen 1 und 6 eingeben, und die Funktion soll überprüfen, ob diese Zahlen unterschiedlich sind.
+Erstelle eine Funktion, die drei Zahlen vergleicht. Der Benutzer soll drei Zahlen zwischen 1 und 6 eingeben, und die Funktion soll überprüfen, ob diese Zahlen unterschiedlich sind. Das Programm soll so lange laufen, bis die Zahlen korrekt sind.
 
 ## Aufgabe 8.5
 Schreibe ein Programm, welches mittels einer while-Schleife Punkte zeichnet, die immer kleiner werden (siehe Bild). Verwende dazu eine Variable radius, welche fortlaufend verkleinert wird (z.B. in jedem Durchgang halbiert). Die Schleife soll erst dann beenden, wenn der Wert von radius kleiner als 1 ist. 
