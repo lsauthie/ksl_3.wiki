@@ -24,6 +24,21 @@ print("das spiel ist fertig")
 ## Aufgabe 8.2
 Erstelle ein Programm, das für eine vom Benutzer eingegebene Quadratzahl die Quadratwurzel findet, ohne das Modul „math“ zu verwenden. Zum Beispiel: Wenn man 49 eingibt, testet das Programm alle Varianten von 1 bis 49 und stoppt, sobald die Lösung gefunden wurde.
 
+<!--
+'''python
+quadrat = int(input("was ist den quadrat: "))
+
+for i in range(quadrat):
+    print(i, end=" - ")
+    
+    if i*i == quadrat:
+        print("Ja")
+        break
+    else:
+        print("Nein")
+'''
+-->
+
 ## Aufgabe 8.3
 Erstelle eine Funktion, die die Fibonacci-Reihe bis zum angegebenen Parameter ausgibt, zum Beispiel fib(6) = 1 1 2 3 5 8.
 
