@@ -42,6 +42,31 @@ for i in range(quadrat):
 ## Aufgabe 8.3
 Erstelle eine Funktion, die die Fibonacci-Reihe bis zum angegebenen Parameter ausgibt, zum Beispiel fib(6) = 1 1 2 3 5 8.
 
+<!--
+'''python
+def fib(n):
+
+    n_2 = 1
+    n_1 = 1
+
+    #1,1,2,3,5,8 - 6 Iterationen
+    
+    index = 3
+    fib = 1
+    
+    while(index <= n):
+        fib = n_2 + n_1
+        n_2 = n_1
+        n_1 = fib
+    
+        index += 1
+        
+    print(n, ': ', fib)
+
+fib(100)
+'''
+-->
+
 ## Aufgabe 8.4 
 Erstelle eine Funktion, die drei Zahlen vergleicht. Der Benutzer soll drei Zahlen zwischen 1 und 6 eingeben, und die Funktion soll überprüfen, ob diese Zahlen unterschiedlich sind. Das Programm soll so lange laufen, bis die Zahlen korrekt sind.
 
