@@ -19,10 +19,8 @@ def main():
     elif wahl == "2":
         print("2. Liste anzeigen")
     elif wahl == "3":
-        artikel_loeschen(einkaufsliste)
-    elif wahl == "4":
         print("3. Einen Artikel löschen")
-    else:
+    elif wahl == "4":
         print("4. Beenden")
 
 main()
