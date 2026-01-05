@@ -1,3 +1,6 @@
+# Teil 2
+Ändere den Code so, dass das Programm nur beendet wird, wenn die Option 4 ausgewählt wird. Ändere außerdem den Code so, dass der Benutzer informiert wird, wenn eine ungültige Option ausgewählt wurde, zum Beispiel die 5.
+
 # Teil 1
 Entwickeln Sie eine Funktion, mit der der Benutzer eine der folgenden Optionen auswählen kann:
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/32430e10-fccf-4a1d-8be6-6b71f7c548df" />
