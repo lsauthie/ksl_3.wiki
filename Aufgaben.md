@@ -1,6 +1,43 @@
-# Lektion 8 - Wiederholung
+# Lektion 8 - Schleifen und Konditionen
 
-15.12.2025: Keine neue Aufgaben.
+## Aufgabe 8.1 
+Erstelle eine Funktion, die es ermöglicht, eine quadratische Spirale von außen nach innen zu zeichnen. Die Anfangsgröße sowie die Verkleinerung sollen als Parameter übergeben werden. Sobald die Mindestgröße von 5 erreicht ist, wird das Programm beendet.
+
+Ändere den Code so, dass die Anzahl der Seiten als Parameter angegeben wird.
+
+## Aufgabe 8.2
+Erstelle ein Programm, das für eine vom Benutzer eingegebene Quadratzahl die Quadratwurzel findet, ohne das Modul „math“ zu verwenden. Zum Beispiel: Wenn man 49 eingibt, testet das Programm alle Varianten von 1 bis 49 und stoppt, sobald die Lösung gefunden wurde.
+
+## Aufgabe 8.3
+Erstelle eine Funktion, die die Fibonacci-Reihe bis zum angegebenen Parameter ausgibt, zum Beispiel fib(6) = 1 1 2 3 5 8.
+
+## Aufgabe 8.4 
+Erstelle eine Funktion, die drei Zahlen vergleicht. Der Benutzer soll drei Zahlen zwischen 1 und 6 eingeben, und die Funktion soll überprüfen, ob diese Zahlen unterschiedlich sind.
+
+## Aufgabe 8.5
+Schreibe ein Programm, welches mittels einer while-Schleife Punkte zeichnet, die immer kleiner werden (siehe Bild). Verwende dazu eine Variable radius, welche fortlaufend verkleinert wird (z.B. in jedem Durchgang halbiert). Die Schleife soll erst dann beenden, wenn der Wert von radius kleiner als 1 ist. 
+ 
+Hinweis: Der Befehl dot(durchmesser) zeichnet einen ausgefüllten Punkt mit dem angegebenen Durchmesser um den Ort, wo die Turtle steht. Überlege dir genau, wie du von einem Mittelpunkt zum nächsten kommen kannst. 
+
+<img width="632" height="179" alt="image" src="https://github.com/user-attachments/assets/8ca2874f-bfbf-4eda-9aad-be3d17fc23e5" />
+
+## Aufgabe 8.6
+Schreibe einen Befehl divisionMitRest(a, b). Dieser Befehl erhält als Eingabe zwei Zahlen a und b. Der Befehl soll den ganzzahligen Rest der Division a:b berechnen. Dabei steht dir nur die Operation Addition resp. Subtraktion zur Verfügung. 
+
+Beispiel: divisionMitRest(19, 4) soll als Resultat den Rest 3 ausgeben. (19 : 4 gibt 4 Rest 3)  
+
+Vorgehen: Benutze eine while-Schleife. In der Schleife subtrahierst du b von a solange dies möglich ist. Falls diese Subtraktion ein Resultat kleiner als Null ergibt, bist du zu weit gegangen. Gib den verbleibenden Rest mit dem print()-Befehl aus. 
+ 
+Erweiterung: Kannst du mit wenig Erweiterungen auch das Resultat der ganzzahligen Division ausgeben? Zähle dazu einfach mit, wie viele Male eine Subtraktion möglich war.
+
+## Aufgabe 8.7
+Verwende dein bisheriges Wissen, um Quadrate ineinander zu verschachteln. Definiere dazu zuerst einen Befehl quadrat(laenge), der dir ein Quadrat mit beliebiger Seitenlänge zeichnet. Benutze anschliessend eine while-Schleife, in welcher in jedem Durchgang ein Quadrat gezeichnet wird und sich die Turtle dann für das nächste, kleinere Quadrat ausrichtet. Die Quadrate sind jeweils um 45° verdreht, die Seitenlänge des nächsten Quadrats erhälst du, indem du durch 1.41 dividierst (genau: durch Wurzel 2 - warum ist das so?). Beende die Schleife, sobald die neue Seitenlänge zu klein ist, um sinnvoll gezeichnet zu werden.
+
+<img width="214" height="211" alt="image" src="https://github.com/user-attachments/assets/62c9d7f9-8107-486f-8db8-2ea5009b4a12" />
+
+## Aufgabe 8.8
+
+Schwierig: Schreibe eine Funktion istPrim(n), welche mit einer while-Schleife überprüft, ob n eine Primzahl ist. Du kannst dazu den Ganzzahl-Divisions-Operator // verwenden - er liefert dir das Resultat einer Division ohne Dezimalstellen resp. ohne den Rest: 13//4=3 
 
 # Lektion 7 - if / else
 
