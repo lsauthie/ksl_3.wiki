@@ -4,6 +4,22 @@
 Erstelle eine Funktion, die es ermöglicht, eine quadratische Spirale von außen nach innen zu zeichnen. Die Anfangsgröße sowie die Verkleinerung sollen als Parameter übergeben werden. Sobald die Mindestgröße von 5 erreicht ist, wird das Programm beendet.
 
 Ändere den Code so, dass die Anzahl der Seiten als Parameter angegeben wird.
+<!--
+'''python
+from turtle import *
+
+def spiral(lange, verk):
+    while(lange > 5):
+        fd(lange)
+        rt(90)
+        lange -= verk
+
+lange = int(input("was ist die Lange: "))
+verkleinung = int(input("was ist die Verkleinung: "))
+spiral(lange, verkleinung)
+print("das spiel ist fertig")
+'''
+-->
 
 ## Aufgabe 8.2
 Erstelle ein Programm, das für eine vom Benutzer eingegebene Quadratzahl die Quadratwurzel findet, ohne das Modul „math“ zu verwenden. Zum Beispiel: Wenn man 49 eingibt, testet das Programm alle Varianten von 1 bis 49 und stoppt, sobald die Lösung gefunden wurde.
