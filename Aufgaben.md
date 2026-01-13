@@ -73,6 +73,19 @@ Hinweis: Der Befehl dot(durchmesser) zeichnet einen ausgefüllten Punkt mit dem 
 
 <img width="632" height="179" alt="image" src="https://github.com/user-attachments/assets/8ca2874f-bfbf-4eda-9aad-be3d17fc23e5" />
 
+```python
+from turtle import *
+
+rad = int(input("was ist den Radius: "))
+hideturtle()
+
+while(rad >= 1):
+    dot(rad)
+    penup()
+    fd(rad/2+rad*0.75/2)
+    rad = rad*0.75 # -75%
+```
+
 ## Aufgabe 8.5
 Schreibe einen Befehl divisionMitRest(a, b). Dieser Befehl erhält als Eingabe zwei Zahlen a und b. Der Befehl soll den ganzzahligen Rest der Division a:b berechnen. Dabei steht dir nur die Operation Addition resp. Subtraktion zur Verfügung. 
 
