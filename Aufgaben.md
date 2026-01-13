@@ -5,7 +5,7 @@ Erstelle eine Funktion, die es ermöglicht, eine quadratische Spirale von außen
 
 Ändere den Code so, dass die Anzahl der Seiten als Parameter angegeben wird.
 
-'''python
+```python
 from turtle import *
 
 def spiral(lange, verk):
@@ -18,14 +18,14 @@ lange = int(input("was ist die Lange: "))
 verkleinung = int(input("was ist die Verkleinung: "))
 spiral(lange, verkleinung)
 print("das spiel ist fertig")
-'''
+```
 
 
 ## Aufgabe 8.2
 Erstelle ein Programm, das für eine vom Benutzer eingegebene Quadratzahl die Quadratwurzel findet, ohne das Modul „math“ zu verwenden. Zum Beispiel: Wenn man 49 eingibt, testet das Programm alle Varianten von 1 bis 49 und stoppt, sobald die Lösung gefunden wurde.
 
 
-'''python
+```python
 quadrat = int(input("was ist den quadrat: "))
 
 for i in range(quadrat):
@@ -36,14 +36,14 @@ for i in range(quadrat):
         break
     else:
         print("Nein")
-'''
+```
 
 
 ## Aufgabe 8.3
 Erstelle eine Funktion, die die Fibonacci-Reihe bis zum angegebenen Parameter ausgibt, zum Beispiel fib(6) = 1 1 2 3 5 8.
 
 
-'''python
+```python
 def fib(n):
 
     n_2 = 1
@@ -64,7 +64,7 @@ def fib(n):
     print(n, ': ', fib)
 
 fib(100)
-'''
+```
 
 ## Aufgabe 8.4 
 Erstelle eine Funktion, die drei Zahlen vergleicht. Der Benutzer soll drei Zahlen zwischen 1 und 6 eingeben, und die Funktion soll überprüfen, ob diese Zahlen unterschiedlich sind. Das Programm soll so lange laufen, bis die Zahlen korrekt sind.
@@ -94,7 +94,6 @@ Verwende dein bisheriges Wissen, um Quadrate ineinander zu verschachteln. Defini
 
 Schwierig: Schreibe eine Funktion istPrim(n), welche mit einer while-Schleife überprüft, ob n eine Primzahl ist. Du kannst dazu den Ganzzahl-Divisions-Operator // verwenden - er liefert dir das Resultat einer Division ohne Dezimalstellen resp. ohne den Rest: 13//4=3
 
-<!--
 ```python
 def prime(n):
     gefunden = 0
@@ -113,7 +112,6 @@ def prime(n):
 number = 7
 prime(number)
 ```
--->
 
 # Lektion 7 - if / else
 
