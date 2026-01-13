@@ -95,6 +95,21 @@ Vorgehen: Benutze eine while-Schleife. In der Schleife subtrahierst du b von a s
  
 Erweiterung: Kannst du mit wenig Erweiterungen auch das Resultat der ganzzahligen Division ausgeben? Zähle dazu einfach mit, wie viele Male eine Subtraktion möglich war.
 
+```python
+def divisionMitRest(a,b):
+    c = 0
+    
+    while(a>=b):
+        a = a-b
+        c += 1 #gleich wie c = c+1
+        
+    print("Ganzzahl Division ist: ", c)
+    print("Rest ist: ", a)
+    
+    
+divisionMitRest(19, 4)
+```
+
 ## Aufgabe 8.6
 Verwende dein bisheriges Wissen, um Quadrate ineinander zu verschachteln. Definiere dazu zuerst einen Befehl quadrat(laenge), der dir ein Quadrat mit beliebiger Seitenlänge zeichnet. Benutze anschliessend eine while-Schleife, in welcher in jedem Durchgang ein Quadrat gezeichnet wird und sich die Turtle dann für das nächste, kleinere Quadrat ausrichtet. Die Quadrate sind jeweils um 45° verdreht, die Seitenlänge des nächsten Quadrats erhälst du, indem du durch 1.41 dividierst (genau: durch Wurzel 2 - warum ist das so?). Beende die Schleife, sobald die neue Seitenlänge zu klein ist, um sinnvoll gezeichnet zu werden.
 
