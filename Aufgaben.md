@@ -4,7 +4,7 @@
 Erstelle eine Funktion, die es ermöglicht, eine quadratische Spirale von außen nach innen zu zeichnen. Die Anfangsgröße sowie die Verkleinerung sollen als Parameter übergeben werden. Sobald die Mindestgröße von 5 erreicht ist, wird das Programm beendet.
 
 Ändere den Code so, dass die Anzahl der Seiten als Parameter angegeben wird.
-<!--
+
 '''python
 from turtle import *
 
@@ -19,12 +19,12 @@ verkleinung = int(input("was ist die Verkleinung: "))
 spiral(lange, verkleinung)
 print("das spiel ist fertig")
 '''
--->
+
 
 ## Aufgabe 8.2
 Erstelle ein Programm, das für eine vom Benutzer eingegebene Quadratzahl die Quadratwurzel findet, ohne das Modul „math“ zu verwenden. Zum Beispiel: Wenn man 49 eingibt, testet das Programm alle Varianten von 1 bis 49 und stoppt, sobald die Lösung gefunden wurde.
 
-<!--
+
 '''python
 quadrat = int(input("was ist den quadrat: "))
 
@@ -37,12 +37,12 @@ for i in range(quadrat):
     else:
         print("Nein")
 '''
--->
+
 
 ## Aufgabe 8.3
 Erstelle eine Funktion, die die Fibonacci-Reihe bis zum angegebenen Parameter ausgibt, zum Beispiel fib(6) = 1 1 2 3 5 8.
 
-<!--
+
 '''python
 def fib(n):
 
@@ -65,7 +65,6 @@ def fib(n):
 
 fib(100)
 '''
--->
 
 ## Aufgabe 8.4 
 Erstelle eine Funktion, die drei Zahlen vergleicht. Der Benutzer soll drei Zahlen zwischen 1 und 6 eingeben, und die Funktion soll überprüfen, ob diese Zahlen unterschiedlich sind. Das Programm soll so lange laufen, bis die Zahlen korrekt sind.
