@@ -113,7 +113,27 @@ divisionMitRest(19, 4)
 ## Aufgabe 8.6
 Verwende dein bisheriges Wissen, um Quadrate ineinander zu verschachteln. Definiere dazu zuerst einen Befehl quadrat(laenge), der dir ein Quadrat mit beliebiger Seitenlänge zeichnet. Benutze anschliessend eine while-Schleife, in welcher in jedem Durchgang ein Quadrat gezeichnet wird und sich die Turtle dann für das nächste, kleinere Quadrat ausrichtet. Die Quadrate sind jeweils um 45° verdreht, die Seitenlänge des nächsten Quadrats erhälst du, indem du durch 1.41 dividierst (genau: durch Wurzel 2 - warum ist das so?). Beende die Schleife, sobald die neue Seitenlänge zu klein ist, um sinnvoll gezeichnet zu werden.
 
+`Warum ist das so => Pythagoras`
+
 <img width="214" height="211" alt="image" src="https://github.com/user-attachments/assets/62c9d7f9-8107-486f-8db8-2ea5009b4a12" />
+
+```python
+from turtle import *
+speed(100)
+hideturtle()
+
+def quadrat(lange):
+    for i in range(4):
+        fd(lange)
+        rt(90)
+        
+lange = 300
+while(lange>5):
+    quadrat(lange)
+    fd(lange/2)
+    rt(45)
+    lange = lange / 1.41
+```
 
 ## Aufgabe 8.7
 
