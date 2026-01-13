@@ -66,17 +66,14 @@ def fib(n):
 fib(100)
 ```
 
-## Aufgabe 8.4 
-Erstelle eine Funktion, die drei Zahlen vergleicht. Der Benutzer soll drei Zahlen zwischen 1 und 6 eingeben, und die Funktion soll überprüfen, ob diese Zahlen unterschiedlich sind. Das Programm soll so lange laufen, bis die Zahlen korrekt sind.
-
-## Aufgabe 8.5
+## Aufgabe 8.4
 Schreibe ein Programm, welches mittels einer while-Schleife Punkte zeichnet, die immer kleiner werden (siehe Bild). Verwende dazu eine Variable radius, welche fortlaufend verkleinert wird (z.B. in jedem Durchgang halbiert). Die Schleife soll erst dann beenden, wenn der Wert von radius kleiner als 1 ist. 
  
 Hinweis: Der Befehl dot(durchmesser) zeichnet einen ausgefüllten Punkt mit dem angegebenen Durchmesser um den Ort, wo die Turtle steht. Überlege dir genau, wie du von einem Mittelpunkt zum nächsten kommen kannst. 
 
 <img width="632" height="179" alt="image" src="https://github.com/user-attachments/assets/8ca2874f-bfbf-4eda-9aad-be3d17fc23e5" />
 
-## Aufgabe 8.6
+## Aufgabe 8.5
 Schreibe einen Befehl divisionMitRest(a, b). Dieser Befehl erhält als Eingabe zwei Zahlen a und b. Der Befehl soll den ganzzahligen Rest der Division a:b berechnen. Dabei steht dir nur die Operation Addition resp. Subtraktion zur Verfügung. 
 
 Beispiel: divisionMitRest(19, 4) soll als Resultat den Rest 3 ausgeben. (19 : 4 gibt 4 Rest 3)  
@@ -85,12 +82,12 @@ Vorgehen: Benutze eine while-Schleife. In der Schleife subtrahierst du b von a s
  
 Erweiterung: Kannst du mit wenig Erweiterungen auch das Resultat der ganzzahligen Division ausgeben? Zähle dazu einfach mit, wie viele Male eine Subtraktion möglich war.
 
-## Aufgabe 8.7
+## Aufgabe 8.6
 Verwende dein bisheriges Wissen, um Quadrate ineinander zu verschachteln. Definiere dazu zuerst einen Befehl quadrat(laenge), der dir ein Quadrat mit beliebiger Seitenlänge zeichnet. Benutze anschliessend eine while-Schleife, in welcher in jedem Durchgang ein Quadrat gezeichnet wird und sich die Turtle dann für das nächste, kleinere Quadrat ausrichtet. Die Quadrate sind jeweils um 45° verdreht, die Seitenlänge des nächsten Quadrats erhälst du, indem du durch 1.41 dividierst (genau: durch Wurzel 2 - warum ist das so?). Beende die Schleife, sobald die neue Seitenlänge zu klein ist, um sinnvoll gezeichnet zu werden.
 
 <img width="214" height="211" alt="image" src="https://github.com/user-attachments/assets/62c9d7f9-8107-486f-8db8-2ea5009b4a12" />
 
-## Aufgabe 8.8
+## Aufgabe 8.7
 
 Schwierig: Schreibe eine Funktion istPrim(n), welche mit einer while-Schleife überprüft, ob n eine Primzahl ist. Du kannst dazu den Ganzzahl-Divisions-Operator // verwenden - er liefert dir das Resultat einer Division ohne Dezimalstellen resp. ohne den Rest: 13//4=3
 
