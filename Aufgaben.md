@@ -50,6 +50,24 @@ print(zahlen)
 ```
 -->
 
+## Aufgabe 9.4
+Erstelle eine Funktion, die eine vom Benutzer eingegebene Binärzahl in eine Dezimalzahl umwandelt. Berücksichtige dabei, dass ein String (z. B. „100“) iterierbar ist. Du kannst daher eine Schleife verwenden, um alle Zeichen des Strings zu durchlaufen.
+
+<!--
+```python
+bin_input = input("Was ist das Binär-Zahl: ")
+
+exponent = len(bin_input)-1
+summe = 0
+
+for i in bin_input:
+    summe += int(i) * 2**exponent
+    exponent -= 1
+    
+print(summe)
+```
+-->
+
 # Lektion 8 - Schleifen und Konditionen
 
 ## Aufgabe 8.1 
