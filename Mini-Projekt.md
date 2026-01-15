@@ -1,3 +1,18 @@
+# Teil 3
+Beginne damit, in den ersten Zeilen deines Programms eine Liste zu definieren.
+Erstelle drei Funktionen:
+
+**Die erste Funktion** soll es dir ermöglichen, einen Artikel zur Liste hinzuzufügen.
+Wenn der Benutzer (1) auswählt, soll er eine Zutat eingeben können, die der Liste hinzugefügt wird.
+
+**Die zweite Funktion** soll es dem Benutzer ermöglichen, die Liste mit dem Index jeder Zutat anzuzeigen.
+Diese Funktion wird aufgerufen, wenn der Benutzer (2) auswählt.
+
+**Die dritte Funktion** soll eine Zutat mithilfe des Indexes aus der Liste entfernen.
+Der Benutzer muss daher zuerst die Zutaten in der Liste sehen (zweite Funktion) und anschliessend den Index der Zutat auswählen, die entfernt werden soll.
+
+Nimm die notwendigen Änderungen vor, damit dein Programm funktionsfähig ist.
+
 # Teil 2
 Ändere den Code so, dass das Programm nur beendet wird, wenn die Option 4 ausgewählt wird. Ändere außerdem den Code so, dass der Benutzer informiert wird, wenn eine ungültige Option ausgewählt wurde, zum Beispiel die 5.
 
