@@ -1,3 +1,55 @@
+# Lektion 9 - Listen
+
+## Aufgabe 9.1
+Eine Liste ist von ihrem Design her iterierbar.
+Erstelle eine Iteration mithilfe der Indizes der Liste, das heißt eine Schleife, die alle Elemente einer Liste über den Index auflistet.
+Du kannst mit der folgenden Liste arbeiten.
+```python
+voegel = ["Spatz", "Amsel", "Adler", "Taube", "Eule", "Falke", "Kranich", "Storch", "Schwan", "Specht"]
+```
+
+<!--
+```python
+voegel = ["Spatz", "Amsel", "Adler", "Taube", "Eule", "Falke", "Kranich", "Storch", "Schwan", "Specht"]
+
+for i in range(len(voegel)):
+    print(voegel[i])
+```
+-->
+
+## Aufgabe 9.2
+Der Benutzer soll einen Vogelnamen eingeben können. Wenn dieser in der Liste 9.1 vorhanden ist, wird der Benutzer darüber informiert, dass dieser Vogel bekannt ist. Andernfalls soll der Vogel zur Liste hinzugefügt werden und die aktualisierte Liste wird dem Benutzer ausgegeben.
+
+<!--
+```python
+voegel = ["Spatz", "Amsel", "Adler", "Taube", "Eule", "Falke", "Kranich", "Storch", "Schwan", "Specht"]
+
+neue_name = input("Gib mir eine Vogel-Art: ")
+
+if neue_name in voegel:
+    print("Danke es existiert schon")
+else:
+    voegel.append(neue_name)
+    print("Die Liste wurde aktualisiert")
+    print(voegel)
+```
+-->
+
+## Aufgabe 9.3
+Erstelle ein Programm, das eine Liste mit allen Zahlen zwischen 0 und 1000 erzeugt, die weder Vielfache von 7 sind (verwende den Modulo-Operator „%“), noch die Ziffer 7 enthalten. Beachte, dass ein String eine Liste von Zeichen ist; du kannst daher das Zeichen „7“ und den Operator „in“ verwenden.
+
+<!--
+```python
+zahlen = []
+
+for i in range(1000):
+    if not(i%7 == 0) and not('7' in str(i)):
+        zahlen.append(i)
+        
+print(zahlen)
+```
+-->
+
 # Lektion 8 - Schleifen und Konditionen
 
 ## Aufgabe 8.1 
