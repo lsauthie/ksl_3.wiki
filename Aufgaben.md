@@ -38,7 +38,7 @@ Erstelle ein Programm, das eine Liste mit allen Zahlen zwischen 0 und 1000 erzeu
 ```python
 zahlen = []
 
-for i in range(1000):
+for i in range(1001):
     if not(i%7 == 0) and not('7' in str(i)):
         zahlen.append(i)
         
