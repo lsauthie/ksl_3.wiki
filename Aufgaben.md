@@ -8,19 +8,18 @@ Du kannst mit der folgenden Liste arbeiten.
 voegel = ["Spatz", "Amsel", "Adler", "Taube", "Eule", "Falke", "Kranich", "Storch", "Schwan", "Specht"]
 ```
 
-<!--
 ```python
 voegel = ["Spatz", "Amsel", "Adler", "Taube", "Eule", "Falke", "Kranich", "Storch", "Schwan", "Specht"]
 
 for i in range(len(voegel)):
     print(voegel[i])
 ```
--->
+
 
 ## Aufgabe 9.2
 Der Benutzer soll einen Vogelnamen eingeben können. Wenn dieser in der Liste 9.1 vorhanden ist, wird der Benutzer darüber informiert, dass dieser Vogel bekannt ist. Andernfalls soll der Vogel zur Liste hinzugefügt werden und die aktualisierte Liste wird dem Benutzer ausgegeben.
 
-<!--
+
 ```python
 voegel = ["Spatz", "Amsel", "Adler", "Taube", "Eule", "Falke", "Kranich", "Storch", "Schwan", "Specht"]
 
@@ -33,12 +32,12 @@ else:
     print("Die Liste wurde aktualisiert")
     print(voegel)
 ```
--->
+
 
 ## Aufgabe 9.3
 Erstelle ein Programm, das eine Liste mit allen Zahlen zwischen 0 und 1000 erzeugt, die weder Vielfache von 7 sind (verwende den Modulo-Operator „%“), noch die Ziffer 7 enthalten. Beachte, dass ein String eine Liste von Zeichen ist; du kannst daher das Zeichen „7“ und den Operator „in“ verwenden.
 
-<!--
+
 ```python
 zahlen = []
 
@@ -48,12 +47,12 @@ for i in range(1000):
         
 print(zahlen)
 ```
--->
+
 
 ## Aufgabe 9.4
 Erstelle eine Funktion, die eine vom Benutzer eingegebene Binärzahl in eine Dezimalzahl umwandelt. Berücksichtige dabei, dass ein String (z. B. „100“) iterierbar ist. Du kannst daher eine Schleife verwenden, um alle Zeichen des Strings zu durchlaufen.
 
-<!--
+
 ```python
 bin_input = input("Was ist das Binär-Zahl: ")
 
@@ -66,7 +65,6 @@ for i in bin_input:
     
 print(summe)
 ```
--->
 
 # Lektion 8 - Schleifen und Konditionen
 
