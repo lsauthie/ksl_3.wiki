@@ -4,9 +4,6 @@
 Eine Liste ist von ihrem Design her iterierbar.
 Erstelle eine Iteration mithilfe der Indizes der Liste, das heißt eine Schleife, die alle Elemente einer Liste über den Index auflistet.
 Du kannst mit der folgenden Liste arbeiten.
-```python
-voegel = ["Spatz", "Amsel", "Adler", "Taube", "Eule", "Falke", "Kranich", "Storch", "Schwan", "Specht"]
-```
 
 ```python
 voegel = ["Spatz", "Amsel", "Adler", "Taube", "Eule", "Falke", "Kranich", "Storch", "Schwan", "Specht"]
