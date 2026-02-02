@@ -13,6 +13,51 @@ Der Benutzer muss daher zuerst die Zutaten in der Liste sehen (zweite Funktion) 
 
 Nimm die notwendigen Änderungen vor, damit dein Programm funktionsfähig ist.
 
+```python
+print("\n=== EINKAUFSLISTE ===")
+print("1. Einen Artikel hinzufügen")
+print("2. Liste anzeigen")
+print("3. Einen Artikel löschen")
+print("4. Beenden")
+
+liste = ["butter", "brot"]
+
+def show():
+    print("------------")
+    print("Liste anzeigen: ")
+    for i in liste:
+        print(liste.index(i), ": ", i)
+    print("------------")
+        
+def add_item():
+    print("------------")
+    item = input("Welecher Artikel willst du hinzufügen: ")
+    if item not in liste:
+        liste.append(item)
+    print("------------")
+        
+def remove_item():
+    show()
+    item_id = int(input("Welcher Artikel willst du wegnehmen: "))
+    liste.remove(liste[item_id])
+    print("Artikel ist weg")
+
+while(True):
+    wahl = input("Bitte wählen Sie eine Option: ")
+
+    if wahl == "1":
+        add_item()
+    elif wahl == "2":
+        show()
+    elif wahl == "3":
+        remove_item()
+    elif wahl == "4":
+        print("4. Beenden")
+        break
+    else:
+        print("Option ist nicht valid")
+```
+
 # Teil 2
 Ändere den Code so, dass das Programm nur beendet wird, wenn die Option 4 ausgewählt wird. Ändere außerdem den Code so, dass der Benutzer informiert wird, wenn eine ungültige Option ausgewählt wurde, zum Beispiel die 5.
 
