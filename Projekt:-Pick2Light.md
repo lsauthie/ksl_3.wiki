@@ -4,7 +4,7 @@ Diese Seite enthält alle Informationen zum Projekt, das uns im zweiten Semester
 
 Es ist wichtig, dass ihr die grundlegenden Konzepte beherrscht, die wir im Herbstsemester behandelt haben, insbesondere:
 
-* das Modul „turtle“
+* das Modul „turtle“ - [CheatSheet](https://eduzh.sharepoint.com/:b:/r/teams/2080AAD-365-M-COU-EBI2080-M25Inf002/Freigegebene%20Dokumente/General/python/[Turtle-Graphics-Cheat-Sheet.pdf](https://eduzh.sharepoint.com/:b:/r/teams/2080AAD-365-M-COU-EBI2080-M25Inf002/Freigegebene%20Dokumente/General/python/Turtle-Graphics-Cheat-Sheet.pdf?csf=1&web=1&e=i1sEbW)?csf=1&web=1&e=i1sEbW)
 * Schleifen
 * Funktionen
 * Variablen
