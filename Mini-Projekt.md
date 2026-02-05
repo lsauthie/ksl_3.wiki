@@ -13,7 +13,6 @@ Der Benutzer muss daher zuerst die Zutaten in der Liste sehen (zweite Funktion) 
 
 Nimm die notwendigen Änderungen vor, damit dein Programm funktionsfähig ist.
 
-<!--
 Du wirst feststellen, dass dieser Code den vom Benutzer eingegebenen Wert nicht überprüft, wenn ein Artikel entfernt wird – kannst du es verbessern?
 ```python
 print("\n=== EINKAUFSLISTE ===")
@@ -59,7 +58,6 @@ while(True):
     else:
         print("Option ist nicht valid")
 ```
--->
 
 # Teil 2
 Ändere den Code so, dass das Programm nur beendet wird, wenn die Option 4 ausgewählt wird. Ändere außerdem den Code so, dass der Benutzer informiert wird, wenn eine ungültige Option ausgewählt wurde, zum Beispiel die 5.
