@@ -14,6 +14,7 @@ Der Benutzer muss daher zuerst die Zutaten in der Liste sehen (zweite Funktion) 
 Nimm die notwendigen Änderungen vor, damit dein Programm funktionsfähig ist.
 
 Du wirst feststellen, dass dieser Code den vom Benutzer eingegebenen Wert nicht überprüft, wenn ein Artikel entfernt wird – kannst du es verbessern?
+
 ```python
 print("\n=== EINKAUFSLISTE ===")
 print("1. Einen Artikel hinzufügen")
