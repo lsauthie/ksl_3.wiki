@@ -1,5 +1,57 @@
 Diese Seite enthält alle Informationen zum Projekt, das uns im zweiten Semester beschäftigen wird.
 
+# Bewertung
+
+Reihum werdet ihr euren Code präsentieren. Diese Präsentationen führen jeweils zu einer Bewertung.  
+Die Schlussnote ergibt sich aus dem Durchschnitt aller erhaltenen Bewertungen.
+
+> **Wichtig:** Für eine gute oder sehr gute Bewertung wird erwartet, dass ihr nicht nur funktionierenden Code vorzeigt, sondern auch zeigen könnt, dass ihr die Konzepte verstanden habt und euren Lösungsweg erklären könnt.
+
+## Wichtige Bedingungen
+
+Folgende Bedingungen müssen zwingend erfüllt sein:
+
+- Alle Gruppenmitglieder müssen den gesamten produzierten Code verstehen und erklären können.
+- Der Code muss lauffähig sein, d. h. er darf keine schwerwiegenden Fehler enthalten und muss ohne Probleme ausgeführt werden können.
+- Der Code muss sauber und gut lesbar sein. Beispielsweise sollen Variablen- und Funktionsnamen sinnvoll und verständlich gewählt werden.
+- Die im jeweiligen Modul definierten Ziele müssen erreicht werden.
+- Rückmeldungen und Korrekturen des Lehrers aus früheren Präsentationen müssen sichtbar berücksichtigt und umgesetzt werden.
+
+## Referenz
+
+Als Orientierung für einen sauberen Programmierstil kann folgender Leitfaden verwendet werden:
+
+🔗 https://docs.software-challenge.de/entwicklung/python/python-programmierstil
+
+## Bewertungsraster – Projekt Python
+
+Dieses Bewertungsraster dient als Richtlinie.
+
+| Kriterium | Excellent | Gut | Genügend | Ungenügend |
+|-----------|-----------|-----|----------|------------|
+| **Fachliches Verständnis & Präsentation** | Alle Gruppenmitglieder erklären den gesamten Code sicher, klar und strukturiert. Konzepte und Lösungswege werden korrekt begründet. Fragen werden selbstständig beantwortet. | Der Code wird grösstenteils sicher erklärt. Kleinere Unsicherheiten sind vorhanden. | Grundlegende Teile werden verstanden, Erklärungen sind teilweise unklar oder lückenhaft. | Wesentliche Teile des Codes werden nicht verstanden oder falsch erklärt. |
+| **Funktionalität des Codes** | Der Code läuft fehlerfrei und erfüllt alle Anforderungen vollständig. | Der Code funktioniert weitgehend, kleinere Fehler beeinträchtigen das Resultat kaum. | Der Code funktioniert teilweise, enthält jedoch mehrere Fehler. | Der Code ist nicht lauffähig oder erfüllt die Anforderungen nicht. |
+| **Codequalität & Struktur** | Sehr gut strukturierter Code, sinnvolle Variablen- und Funktionsnamen, saubere Einrückung, logische Aufteilung in Funktionen, hohe Lesbarkeit. | Insgesamt übersichtlich, kleinere Schwächen in Struktur oder Benennung. | Verständlich, aber unübersichtlich oder inkonsequent strukturiert. | Schwer lesbar, schlechte Struktur, unklare oder ungeeignete Benennungen. |
+| **Zielerreichung & Umsetzung von Feedback** | Alle Modulziele vollständig erreicht. Feedback wurde konsequent und sichtbar umgesetzt. | Ziele grösstenteils erreicht. Feedback weitgehend berücksichtigt. | Teilziele erreicht. Feedback nur teilweise umgesetzt. | Ziele nicht erreicht. Feedback nicht berücksichtigt. |
+
+## Gesamtbewertung
+
+Die Schlussnote ergibt sich aus der Gesamteinschätzung aller Kriterien:
+
+- **Excellent**
+- **Gut**
+- **Genügend**
+- **Ungenügend**
+- **Nicht beurteilbar**
+
+# Ablauf 
+
+Das Projekt besteht **aus sechs verschiedenen, aufeinander abgestimmten Modulen**. Zu jedem Modul erhaltet ihr eine Einführung sowie ergänzende theoretische Grundlagen. Die gesamte Dokumentation wird an dieser Stelle zur Verfügung gestellt. 
+
+Jedes Modul muss **bis zu einem festgelegten Termin abgeschlossen werden**. Die entsprechenden Termine werden euch im Verlauf des Projekts bekannt gegeben. Je nach Komplexität des Moduls stehen euch eine bestimmte Anzahl von Unterrichtslektionen zur Verfügung, um daran zu arbeiten. Es ist jedoch wichtig, dass die definierten Ziele bis zu den vorgegebenen Terminen erreicht werden. 
+
+Reihum werdet ihr außerdem den aktuellen Stand eures Projekts präsentieren. Weitere Informationen dazu findet ihr im Abschnitt Bewertung.
+
 # Voraussetzungen
 
 Es ist wichtig, dass ihr die grundlegenden Konzepte beherrscht, die wir im Herbstsemester behandelt haben, insbesondere:
