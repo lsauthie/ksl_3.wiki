@@ -1,5 +1,17 @@
 Diese Seite enthält alle Informationen zum Projekt, das uns im zweiten Semester beschäftigen wird.
 
+# Projekt - Teil 1
+
+# Projekt – Einführung
+
+In diesem Projekt entwickeln Sie ein *Pick‑to‑Light*-System, wie es in großen Distributionszentren eingesetzt wird. Dabei handelt es sich um ein halbautomatisiertes System, das eine Bedienperson bei der effizienten Zusammenstellung von Bestellungen unterstützt.
+
+![alt](https://github.com/user-attachments/assets/0f587c61-a78b-4957-a835-f6b236bb1208)
+
+Das System zeigt der Bedienperson an, welche Produkte auszuwählen (*pick*) sind und in welcher Anzahl diese zu einer bestimmten Bestellung hinzugefügt werden müssen. Dieses System wird beispielsweise von Nespresso in seinem Distributionszentrum in Avenches eingesetzt, für den Fall, dass der zentrale Roboter ausfallen sollte.
+
+Das Projekt wird in Python umgesetzt, unter Verwendung des Moduls **Turtle**, das im vorherigen Semester behandelt wurde, sowie unter Anwendung aller bisher gelernten Konzepte. Falls notwendig, werden während des Projekts zusätzliche Inhalte eingeführt.
+
 # Bewertung
 
 Reihum werdet ihr euren Code präsentieren. Diese Präsentationen führen jeweils zu einer Bewertung.  
