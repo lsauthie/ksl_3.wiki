@@ -1,7 +1,7 @@
 Diese Seite enthält alle Informationen zum Projekt, das uns im zweiten Semester beschäftigen wird.
 
 # Projekt - Teil 1
-In diesem ersten Teil erhalten Sie eine Liste von **Artikeln **sowie deren **Mengen **in Form einer Liste. Anschliessend müssen Sie die Benutzeroberfläche erstellen und die Anzeigen initialisieren, das heißt den Produktnamen sowie die verfügbaren Lagerbestände darstellen.
+In diesem ersten Teil erhalten Sie eine Liste von **Artikeln** sowie deren **Mengen** in Form einer Liste. Anschliessend müssen Sie die Benutzeroberfläche erstellen und die Anzeigen initialisieren, das heißt den Produktnamen sowie die verfügbaren Lagerbestände darstellen.
 
 ## Die neuen zu berücksichtigenden Konzepte
 - globale Variablen
