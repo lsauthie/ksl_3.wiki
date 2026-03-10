@@ -18,6 +18,17 @@ Mit dem untenstehenden Code solltet ihr in der Lage sein, folgende Ziele zu erre
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/2c5e257d-ad00-40b0-94a0-92f3d110a5b2" />
 
+## Die neuen zu berücksichtigenden Konzepte
+- globale Variablen
+- ein neuer Datentyp: Tupel
+- neue Turtle‑Funktionen:
+  - `turtle.tracer(0, 0)`
+  - `turtle.goto(x, y)`
+  - `turtle.setheading()`
+  - `turtle.write(t)`
+  - `turtle.done()`
+- Listen miteinander verknüpfen, indem man denselben Index verwendet
+- die Bedeutung von Koordinaten
 
 ## Den Code
 
@@ -102,63 +113,9 @@ def zeichne_raster():
 zeichne_raster()
 done()
 ```
+Wenn ihr den folgenden Code ausführt, solltet ihr das untenstehende Bild erhalten.
 
-# Projekt - Teil 1 (13.03.2026 inkl.)
-In diesem ersten Teil erhalten Sie eine Liste von **Artikeln** sowie deren **Mengen** in Form einer Liste. Anschliessend müssen Sie die Benutzeroberfläche erstellen und die Anzeigen initialisieren, das heißt den Produktnamen sowie die verfügbaren Lagerbestände darstellen.
-
-## Die neuen zu berücksichtigenden Konzepte
-- globale Variablen
-- ein neuer Datentyp: Tupel
-- neue Turtle‑Funktionen:
-  - `turtle.tracer(0, 0)`
-  - `turtle.goto(x, y)`
-  - `turtle.setheading()`
-  - `turtle.write(t)`
-  - `turtle.done()`
-- Listen miteinander verknüpfen, indem man denselben Index verwendet
-- die Bedeutung von Koordinaten
-
-## Ziele:
-- Zeichnen Sie einen Kiosk (ein Gitter) mit einem Platz pro Produkt – das Gitter hat eine Größe von 600x600. Die Felder des Gitters müssen quadratisch sein, d. h. 2x2, 3x3, 4x4 usw. Daher muss zuerst die Anzahl der Artikel überprüft und die passende Gittergröße berechnet werden, bevor es gezeichnet wird.
-- Die Koordinaten jedes Feldes (Quadrats) müssen in einer globalen Liste gespeichert werden.
-- Erstellen Sie eine Funktion, mit der textuelle Informationen zeilenweise in die Felder eingetragen werden können. Die aktuelle Zeile muss für ein gegebenes Feld gespeichert werden – dafür kann eine zweite globale Liste verwendet werden.
-- Für jedes Feld soll der Titel, also der Produktname, hinzugefügt werden. Verwenden Sie dafür die oben erstellte Schreibfunktion.
-- Für jeden Artikel soll der Anfangsbestand hinzugefügt werden. Nutzen Sie auch hierfür die Schreibfunktion.
-- Erstellen Sie für jedes Feld einen roten (-) und einen grünen (+) Knopf.
-- Nur existierende Artikel sollen ein Feld erhalten.
-- Erstellen Sie die Menüleiste mit drei Texten: Bestellungen, Inventar, Bestätigen, unterhalb der Felder.
-
-## Der folgende Code kann verwendet und angepasst werden.
-```python
-from turtle import *
-
-#Init
-win_s = 600
-tracer(0, 0)
-penup()
-hideturtle()
-sc = Screen()
-sc.setup(width=win_s+200, height=win_s+200)
-sc.bgcolor("pink")
-
-#Angaben von Lehrer
-products =      ['Candies', 'Drinks', 'Chips', 'Chocolate', 'News', 'Eletronic']
-inventories =   [5,5,5,5,5]
-
-
-def write_text():
-
-def draw_square():
-
-def draw_array():
-
-        
-draw_array()
-done()
-```
-## Abbildung der Benutzeroberfläche
-<img width="694" height="672" alt="image" src="https://github.com/user-attachments/assets/c2db30f9-61bf-43d0-801c-bf0ddfb21b45" />
-
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/8d1873bc-dc97-4da6-ad03-5e0938f2032c" />
 
 # Projekt – Einführung
 
