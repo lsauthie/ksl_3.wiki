@@ -1,5 +1,108 @@
 Diese Seite enthält alle Informationen zum Projekt, das uns im zweiten Semester beschäftigen wird.
 
+# Projekt – Schritt 1 (20.03.2026)
+
+Der erste Schritt des Projekts wurde vereinfacht.
+
+## Ziele
+
+Mit dem untenstehenden Code solltet ihr in der Lage sein, folgende Ziele zu erreichen:
+
+1. Kopiert den untenstehenden Code. Stellt sicher, dass er korrekt funktioniert.
+2. Ziel ist es, den Code so zu verändern, dass das gleiche Ergebnis wie im Bild erreicht wird.
+3. Das Raster muss dynamisch sein und sich an die Anzahl der Produkte anpassen (im aktuellen Code sind es 6 Produkte).
+4. Fügt einen Titel sowie eine Menüleiste mit folgenden Einträgen hinzu: **Bestellung**, **Inventar**, **Bestätigung**.
+5. Fügt einen grünen Button hinzu (ähnlich wie der rote Button).
+6. Alle textuellen Informationen innerhalb der einzelnen Produktfelder müssen korrekt angezeigt werden.
+7. Speichert die Koordinaten jedes Produkts in einer globalen Liste (siehe Code).
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/2c5e257d-ad00-40b0-94a0-92f3d110a5b2" />
+
+
+## Den Code
+
+```python
+from turtle import *
+
+#Init
+win_s = 600
+tracer(0, 0)
+penup()
+hideturtle()
+sc = Screen()
+sc.setup(width=win_s+200, height=win_s+200)
+sc.bgcolor("pink")
+
+#Angaben von Lehrer
+produkten = ['Candies', 'Drinks', 'Chips', 'Chocolate', 'News', 'Eletronic']
+inventare = [5,6,7,8,9,10]
+
+#Global Variablen
+aufstellung_position = []       #Enthält die Koordinaten für jedes Produkt.
+aufstellung_grosse = 0          #Die Größe eines Platzhalters wird dynamisch berechnet.
+
+def zeichne_aufstellung(x,y,size):
+    goto(x,y)
+    setheading(0)
+    pencolor("black")
+    pendown()
+    for i in range(4):
+        fd(size)
+        lt(90)
+    penup()
+
+
+def zeichne_raster():
+    square_size = 1
+    global aufstellung_grosse
+    global inventare
+
+    aufstellung_grosse = win_s/square_size
+    
+    x_pos = int(0-win_s/2)
+    y_pos = int(0-win_s/2)
+    
+    #Schreibe die Menüleiste
+        
+    #Schreibe den Titel
+    
+    #Zeichne den Platz für jedes Produkt
+    for i in range(square_size):
+        for j in range(square_size):
+            if (x_pos,y_pos) not in aufstellung_position:
+                aufstellung_position.append((x_pos,y_pos))
+            zeichne_aufstellung(x_pos,y_pos,aufstellung_grosse)
+            y_pos = y_pos + aufstellung_grosse
+        x_pos = x_pos+aufstellung_grosse
+        y_pos = int(0-win_s/2)
+        
+    #Für jedes vorhandene Produkt schreibe den Titel und den Inventarwert und zeichne die zwei Buttons in einem Platz
+    i = 0
+    title = produkten[i]
+    x,y = aufstellung_position[i]
+    print(x,y)
+    
+    #zeichne rot
+    goto(x+aufstellung_grosse/3,y+40)
+    pencolor("red")
+    dot(25)
+    
+    #zeichne grun
+    
+    #title
+    pencolor("black")
+    goto(x+10,y+aufstellung_grosse-15)
+    write(title, )
+    
+    #inventar 
+    prod_inv = inventare[produkten.index(title)]
+    goto(x+10,y+aufstellung_grosse-2*15)
+    write("Total: " + str(prod_inv))
+            
+zeichne_raster()
+done()
+```
+
 # Projekt - Teil 1 (13.03.2026 inkl.)
 In diesem ersten Teil erhalten Sie eine Liste von **Artikeln** sowie deren **Mengen** in Form einer Liste. Anschliessend müssen Sie die Benutzeroberfläche erstellen und die Anzeigen initialisieren, das heißt den Produktnamen sowie die verfügbaren Lagerbestände darstellen.
 
