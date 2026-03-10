@@ -9,12 +9,13 @@ Der erste Schritt des Projekts wurde vereinfacht.
 Mit dem untenstehenden Code solltet ihr in der Lage sein, folgende Ziele zu erreichen:
 
 1. Kopiert den untenstehenden Code. Stellt sicher, dass er korrekt funktioniert.
-2. Ziel ist es, den Code so zu verändern, dass das gleiche Ergebnis wie im Bild erreicht wird.
-3. Das Raster muss dynamisch sein und sich an die Anzahl der Produkte anpassen (im aktuellen Code sind es 6 Produkte).
-4. Fügt einen Titel sowie eine Menüleiste mit folgenden Einträgen hinzu: **Bestellung**, **Inventar**, **Bestätigung**.
-5. Fügt einen grünen Button hinzu (ähnlich wie der rote Button).
-6. Alle textuellen Informationen innerhalb der einzelnen Produktfelder müssen korrekt angezeigt werden.
-7. Speichert die Koordinaten jedes Produkts in einer globalen Liste (siehe Code).
+1. Lies den Code aufmerksam durch und versuche, ihn zu verstehen.
+1. Ziel ist es, den Code so zu verändern, dass das gleiche Ergebnis wie im Bild erreicht wird.
+1. Das Raster muss dynamisch sein und sich an die Anzahl der Produkte anpassen (im aktuellen Code sind es 6 Produkte).
+1. Fügt einen Titel sowie eine Menüleiste mit folgenden Einträgen hinzu: **Bestellung**, **Inventar**, **Bestätigung**.
+1. Fügt einen grünen Button hinzu (ähnlich wie der rote Button).
+1. Alle textuellen Informationen innerhalb der einzelnen Produktfelder müssen korrekt angezeigt werden.
+1. Speichert die Koordinaten jedes Produkts in einer globalen Liste (siehe Code).
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/2c5e257d-ad00-40b0-94a0-92f3d110a5b2" />
 
