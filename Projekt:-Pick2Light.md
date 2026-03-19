@@ -1,6 +1,124 @@
 Diese Seite enthält alle Informationen zum Projekt, das uns im zweiten Semester beschäftigen wird.
 
-# Projekt – Schritt 1 (20.03.2026)
+# Schritt 2 (17.04.2026 Noch offen) - Interaktion mit der Benutzeroberfläche
+
+In diesem Teil des Projekts werden wir lernen, wie wir mit der Benutzeroberfläche interagieren können, die wir im ersten Teil erstellt haben.
+
+## Ziel
+
+Das Hauptziel ist es, **Mausklicks zu erkennen**, insbesondere:
+
+- die Position eines Mausklicks (x- und y-Koordinaten)
+- zu verstehen, wo der Benutzer auf die Oberfläche klickt
+
+Dies ist ein wichtiger Schritt, um unsere Anwendung interaktiv zu machen.
+
+## Lernziele
+
+Die Ziele dieser Etappe sind die folgenden:
+
+Bei jedem Mausklick in der Benutzeroberfläche sollt ihr:
+
+- erkennen, **ob der Klick auf einen roten Button** erfolgt ist  
+- erkennen, **ob der Klick auf einen grünen Button** erfolgt ist  
+- bestimmen, **zu welchem Produkt** der Klick gehört  
+- erkennen, ob der Klick **auf einen Bereich des Menüs** erfolgt ist  
+
+## Erwartetes Verhalten
+
+Für jeden Klick soll das Programm:
+
+- die entsprechende Information **in der Konsole ausgeben** (`print`)
+- klar anzeigen, **was angeklickt wurde**
+
+👉 Wichtig:  
+Aktuell wird **noch keine Funktion ausgelöst** (z. B. kein Button-Verhalten). Dies wird erst im **Teil 3** des Projekts umgesetzt.
+
+## Neue Konzepte
+
+Um die Interaktion mit der Benutzeroberfläche zu ermöglichen, müssen zwei neue Konzepte eingeführt werden:
+
+### 1. Die Funktion `onClick`
+
+Die Funktion `onClick` wird jedes Mal aufgerufen, wenn der Benutzer mit der Maus klickt.
+
+Sie ermöglicht es uns:
+
+- einen Mausklick zu **erkennen**
+- die **Position des Klicks (x, y)** zu erhalten
+- auf diesen Klick zu reagieren
+
+👉 Diese Funktion ist zentral für die Interaktivität unserer Anwendung.
+
+---
+
+### 2. Die Funktion `mainLoop`
+
+Die Funktion `mainLoop` sorgt dafür, dass unser Programm ständig läuft und auf Ereignisse wartet.
+
+Sie:
+
+- hält das Fenster offen  
+- wartet auf Benutzeraktionen (z. B. Mausklicks)  
+- ermöglicht es, dass `onClick` überhaupt ausgelöst werden kann  
+
+👉 Ohne `mainLoop` würde das Programm sofort stoppen und keine Interaktion wäre möglich.
+
+## Beispielcode
+
+Der untenstehende Code kann als Beispiel verwendet werden.
+
+- Er kann **direkt kopiert und eingefügt** werden  
+- Er ist **vollständig funktionsfähig**  
+
+👉 Nutzt diesen Code als Grundlage, um zu verstehen, wie die Klick-Erkennung funktioniert.
+
+```python
+from turtle import *
+
+#Init
+win_s = 600
+tracer(0, 0)
+penup()
+hideturtle()
+sc = Screen()
+sc.setup(width=win_s+200, height=win_s+200)
+sc.bgcolor("pink")
+
+#------------------------
+# Neuer Code
+
+goto(-100,100)
+pendown()
+for i in range(4):
+    fd(200)
+    rt(90)
+penup()
+
+def fxn(x,y):
+    global mode
+    
+    
+    if(x > -100 and x < 100 and y > -100 and y < 100):
+        print(x,y,end=" ")
+        print("im Zentrum")
+    else:
+        print(x,y,end=" ")
+        print("nicht im Zentrum")
+    
+
+sc.onclick(fxn)
+sc.mainloop()
+
+#------------------------
+
+done()
+```
+
+<img width="356" height="215" alt="image" src="https://github.com/user-attachments/assets/e337d29c-b698-4518-9227-6a70f326501a" />
+
+
+# Schritt 1 (20.03.2026) - Einführung
 
 Der erste Schritt des Projekts wurde vereinfacht.
 
