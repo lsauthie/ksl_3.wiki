@@ -38,6 +38,9 @@ Aktuell wird **noch keine Funktion ausgelöst** (z. B. kein Button-Verhalten). D
 
 Um die Interaktion mit der Benutzeroberfläche zu ermöglichen, müssen zwei neue Konzepte eingeführt werden:
 
+👉 Hinweis:  
+Diese beiden Funktionen sind an das Objekt `sc` gebunden. `sc` entspricht dem Fenster, das wir zuvor erstellt haben. Schau dir das Beispiel im Code an.
+
 ### 1. Die Funktion `onClick`
 
 Die Funktion `onClick` wird jedes Mal aufgerufen, wenn der Benutzer mit der Maus klickt.
@@ -95,9 +98,7 @@ for i in range(4):
     rt(90)
 penup()
 
-def fxn(x,y):
-    global mode
-    
+def fxn(x,y):  
     
     if(x > -100 and x < 100 and y > -100 and y < 100):
         print(x,y,end=" ")
