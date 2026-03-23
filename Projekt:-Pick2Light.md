@@ -1,5 +1,175 @@
 Diese Seite enthält alle Informationen zum Projekt, das uns im zweiten Semester beschäftigen wird.
 
+# Schritt 3 - Erste Funktionalität: Inventar aktualisieren
+
+## Ziel
+
+In diesem Teil sollt ihr ein System entwickeln, mit dem ihr den Inventarwert der verschiedenen Produkte aktualisieren könnt.
+
+In einem Kiosk oder Lager kommt es sehr häufig vor, dass Inventarwerte angepasst werden müssen, zum Beispiel:
+
+- aufgrund von Diebstahl  
+- wegen Fehlern bei der Eingabe  
+- oder bei allgemeinen Korrekturen  
+
+👉 Genau das ist das Ziel dieser Etappe.
+
+Dazu verwendet ihr die Buttons, die ihr bereits in **Teil 1** erstellt habt.
+
+---
+
+## Zentrale Idee: Zustände (States)
+
+In diesem Teil wird der Zustand des Programms **über das Menü gesteuert**.
+
+### Verhalten
+
+- Klick auf **„Inventar“** → Programm wechselt in den **Inventar-Zustand (State 1)**  
+- Klick auf **„Bestätigung“** → Programm verlässt den Inventar-Zustand und kehrt zurück in den **Standardzustand (State 0)**  
+
+### Bedeutung der Zustände
+
+- **State 0 (Standardzustand):**
+  - Es passiert nichts, wenn auf Buttons geklickt wird  
+  - Optional: Es kann einfach die Klickposition in der Konsole ausgegeben werden (wie in Teil 2)  
+
+- **State 1 (Inventar-Zustand):**
+  - Änderungen am Inventar sind möglich  
+  - Klick auf grüne/rote Buttons verändert die Werte  
+
+👉 Wichtig:  
+Nur im **Inventar-Zustand** dürfen Änderungen durchgeführt werden.
+
+---
+
+## Lernziele
+
+Nach dieser Etappe sollt ihr:
+
+- verstehen, wie ein **State** im Programm verwendet wird  
+- den Zustand des Programms gezielt ändern können  
+- erkennen, welches Produkt angeklickt wurde  
+- den Inventarwert eines Produkts mit den Buttons verändern  
+- eine Liste im Code aktualisieren  
+- die Benutzeroberfläche neu zeichnen (wie in Teil 1)
+
+---
+
+## Was ihr bereits könnt
+
+Dank **Teil 2** seid ihr bereits in der Lage:
+
+- Mausklicks des Benutzers zu erkennen  
+- festzustellen, ob auf **„Inventar“** geklickt wurde  
+- festzustellen, ob ein **roter** oder **grüner Button** angeklickt wurde  
+- zu erkennen, **welches Produkt** betroffen ist  
+
+👉 Diese Informationen reichen aus, um nun die erste Funktionalität zu implementieren.
+
+---
+
+## Erwartetes Verhalten
+
+### 1. In den Inventar-Zustand wechseln
+
+Wenn der Benutzer auf den Menüpunkt **„Inventar“** klickt:
+
+- wechselt das Programm in den Inventar-Zustand  
+
+---
+
+### 2. Inventar ändern
+
+Nur wenn sich das Programm im Inventar-Zustand befindet, dürfen Änderungen vorgenommen werden.
+
+Dann gilt:
+
+- Klick auf den **grünen Button** → Inventar wird erhöht (+1)
+- Klick auf den **roten Button** → Inventar wird reduziert (-1)
+
+Sobald ihr erkannt habt, **welches Produkt** angeklickt wurde, könnt ihr den passenden Wert in der Inventarliste anpassen.
+
+Dazu verwendet ihr die Listen-Techniken, die wir bereits im ersten Semester kennengelernt haben.
+
+👉 Wichtig:  
+Die Änderungen werden **nur in der Liste gespeichert**, die Benutzeroberfläche wird **noch nicht aktualisiert**.
+
+---
+
+### ⭐ Bonus (optional)
+
+Als Zusatzaufgabe könnt ihr versuchen, die Änderungen **direkt sichtbar (live)** anzuzeigen.
+
+Zum Beispiel:
+
+- Anzeige eines Textes **unter dem Produkttitel**  
+- Anzeige **unterhalb des aktuellen Inventarwerts**  
+- Darstellung der letzten Änderung (z. B. „+1“ oder „-1“)  
+
+👉 Ziel:
+
+- Der Benutzer sieht sofort, welche Änderungen vorgenommen wurden  
+- Die endgültige Aktualisierung erfolgt weiterhin erst bei **„Bestätigung“**
+
+👉 Hinweis:
+
+- Die Änderungen werden weiterhin in der Liste gespeichert  
+- Die Live-Anzeige ist nur eine **zusätzliche visuelle Hilfe**
+
+---
+
+### 3. Bestätigung und Anzeige aktualisieren
+
+Erst wenn der Benutzer auf **„Bestätigung“** klickt:
+
+- werden alle Änderungen sichtbar  
+- wird die Benutzeroberfläche vollständig neu gezeichnet  
+
+Der Ablauf ist dann:
+
+1. Mit `clear()` (Turtle Befehl) wird die aktuelle Anzeige gelöscht  
+2. Die Benutzeroberfläche wird **neu gezeichnet**, wie in **Teil 1**, aber mit den **aktualisierten Inventarwerten**  
+3. Mit `update()` (Turtle Befehl) wird das neue Bild von Turtle angezeigt  
+
+👉 Wichtig:  
+
+- Änderungen passieren zuerst **im Hintergrund (Liste)**  
+- Die Anzeige wird **erst bei „Bestätigung“** aktualisiert  
+
+---
+
+## Wichtige Hinweise
+
+- Änderungen am Inventar sind **nur im Inventar-Zustand** erlaubt  
+- Außerhalb dieses Zustands dürfen Klicks auf die Produktbuttons **keine Änderung** auslösen  
+- Die Daten in der Liste und die Anzeige müssen konsistent bleiben  
+- Im Standardzustand kann optional weiterhin nur die Klickposition ausgegeben werden  
+
+---
+
+## Code
+
+Der untenstehende Code zeigt euch, wie eine Liste aktualisiert werden kann.
+
+👉 Verwendet dieses Beispiel als Grundlage und Inspiration für eure eigene Lösung.
+
+```python
+#Angaben von Lehrer
+produkten = ['Candies', 'Drinks', 'Chips', 'Chocolate', 'News', 'Eletronic']
+inventare = [5,6,7,8,9,10]
+
+print(inventare) #alter Inventar
+
+# Ich möchte den Inventarwert des Produkts 'Chips' um eine Einheit erhöhen.
+#Ich beginne damit, den Index zu bestimmen, das heißt die Position von X in der entsprechenden Liste.
+produkt_index = produkten.index('Chips') 
+
+#Anschließend aktualisiere ich den Inventarwert an diesem Index in der Inventarliste.
+inventare[produkt_index] = inventare[produkt_index] + 1
+
+print(inventare) #neuer Inventar
+```
+
 # Schritt 2 (17.04.2026 Noch offen) - Interaktion mit der Benutzeroberfläche
 
 In diesem Teil des Projekts werden wir lernen, wie wir mit der Benutzeroberfläche interagieren können, die wir im ersten Teil erstellt haben.
