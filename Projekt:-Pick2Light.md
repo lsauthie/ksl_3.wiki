@@ -289,7 +289,7 @@ done()
 <img width="356" height="215" alt="image" src="https://github.com/user-attachments/assets/e337d29c-b698-4518-9227-6a70f326501a" />
 
 
-# Schritt 1 (20.03.2026) - Einführung
+# Schritt 1 (20.03.2026) - Die Benutzeroberfläche
 
 Der erste Schritt des Projekts wurde vereinfacht.
 
