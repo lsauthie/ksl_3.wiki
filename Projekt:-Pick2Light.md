@@ -11,6 +11,9 @@ In dieser neuen Etappe werdet ihr Funktionen entwickeln, um **Bestellungen zu ve
 Die Bestellungen werden vom Lehrer bereitgestellt. Sie haben die Form einer **Liste von Listen**. Die Logik ist ähnlich wie bei den Inventarwerten.
 
 ```python
+#Angaben von Lehrer
+produkten = ['Candies', 'Drinks', 'Chips', 'Chocolate', 'News', 'Eletronic']
+inventare = [5,6,7,8,9,10]
 bestellungen = [[3,2,1,0,0,0],[0,0,0,5,0,0]]
 ```
 ---
