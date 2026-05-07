@@ -1,5 +1,144 @@
 Diese Seite enthält alle Informationen zum Projekt, das uns im zweiten Semester beschäftigen wird.
 
+# Schritt 4: Bestellungen verwalten
+
+## Ziel
+
+In der letzten Etappe habt ihr eine Funktion entwickelt, mit der Inventarwerte angepasst werden können.
+
+In dieser neuen Etappe werdet ihr Funktionen entwickeln, um **Bestellungen zu verwalten**.
+
+Die Bestellungen werden vom Lehrer bereitgestellt. Sie haben die Form einer **Liste von Listen**. Die Logik ist ähnlich wie bei den Inventarwerten.
+
+```python
+bestellungen = [[3,2,1,0,0,0],[0,0,0,5,0,0]]
+```
+---
+
+## Grundidee
+
+Eine Bestellung enthält für jedes Produkt die Anzahl der Einheiten, die in die Bestellung aufgenommen werden sollen.
+
+Die Bestellungen werden **eine nach der anderen** verarbeitet.
+
+Dafür muss das Programm speichern, welche Bestellung zuletzt bearbeitet wurde. Dies kann zum Beispiel mit einer globalen Variable gemacht werden, die den aktuellen Index in der Bestellliste speichert.
+
+Wenn der Benutzer auf **„Bestellung“** klickt, wird die nächste Bestellung geladen. Beachtet auch den Fall, wenn alle Bestellungen bereits verarbeitet wurden.
+
+---
+
+## Lernziele
+
+Nach dieser Etappe sollt ihr:
+
+* eine Bestellung aus einer Liste laden können
+* eine Bestellung auf der Benutzeroberfläche anzeigen
+* mit Kopien von Listen arbeiten
+* Inventarwerte während der Bearbeitung aktualisieren
+* den Fortschritt einer Bestellung verwalten
+* eine Zusammenfassung der Bestellung in der Konsole ausgeben
+* die Benutzeroberfläche nach der Bestätigung neu zeichnen
+
+---
+
+## Erwartetes Verhalten
+
+### 1. Bestellung laden und anzeigen
+
+Wenn der Benutzer auf **„Bestellung“** klickt:
+
+* wird die nächste Bestellung geladen
+* die Bestellung wird auf der Benutzeroberfläche angezeigt
+* der Operator sieht für jedes Produkt, wie viele Einheiten in die Bestellung aufgenommen werden sollen
+
+👉 Empfehlung:
+
+Erstellt eine eigene Funktion, um die Bestellinformationen auf der Oberfläche anzuzeigen.
+
+Ab diesem Punkt ist es auch sinnvoll, eine allgemeine Funktion zu haben, mit der ihr Textinformationen auf die Benutzeroberfläche schreiben könnt.
+
+---
+
+### 2. Bestellung bearbeiten
+
+Der Operator kann die Bestellung mit den roten und grünen Buttons bearbeiten.
+
+Dabei gilt:
+
+* Klick auf den **roten Button** → ein Produkt wird gepickt (-1)
+* Klick auf den **grünen Button** → ein Produkt wird zurückgelegt (+1)
+
+Ich empfehle euch, direkt mit den Daten zu arbeiten:
+
+* Wenn ein Produkt gepickt wird, wird der Inventarwert reduziert
+* Gleichzeitig wird die noch zu pickende Menge in der Bestellung reduziert
+
+👉 Wichtig:
+
+Speichert unbedingt den **ursprünglichen Zustand der Bestellung**. Dieser ursprüngliche Zustand wird später benötigt, um eine korrekte Zusammenfassung zu erstellen. Dafür müsst ihr mit einer **Kopie der Liste** arbeiten.
+
+```python
+neue_liste = originale_liste.copy()
+```
+
+---
+
+### 3. Inventar berücksichtigen
+
+Beim Bearbeiten einer Bestellung muss immer geprüft werden, ob genügend Inventar vorhanden ist. Verwendet if-else-Anweisungen mit den Inventarwerten und den Werten der Bestellung.
+
+Wenn ein Kunde mehr Produkte bestellt, als im Lager vorhanden sind:
+
+* können nicht alle Produkte geliefert werden
+* die nicht gelieferten Produkte müssen im Bestellungsbericht sichtbar sein
+
+---
+
+### 4. Bestellung bestätigen
+
+Wenn der Operator mit der Bestellung fertig ist und auf **„Bestätigung“** klickt:
+
+* wird eine Zusammenfassung der Bestellung in der Konsole ausgegeben
+* es wird angezeigt, wie viele Produkte bestellt wurden
+* es wird angezeigt, wie viele Produkte tatsächlich geliefert wurden
+* die Bestellung gilt als abgeschlossen
+* die nächste Bestellung kann später geladen werden
+
+Nach der Bestätigung muss die gesamte Benutzeroberfläche neu gezeichnet werden, weil sich die Inventarwerte verändert haben. Dasselbe Prinzip wie in Teil 3 der Inventarverwaltung. Die Funktion sollte deshalb wiederverwendet werden können.
+
+---
+
+## Aufgabe
+
+Implementiert die Verwaltung von Bestellungen:
+
+* Klick auf **„Bestellung“** lädt die nächste Bestellung
+* die Bestellung wird auf der Benutzeroberfläche angezeigt
+* der Operator bearbeitet die Bestellung mit den roten und grünen Buttons
+* beim Picken wird das Inventar reduziert
+* gleichzeitig wird die noch zu pickende Menge reduziert (muss nicht angezeigt werden)
+* der ursprüngliche Zustand der Bestellung wird gespeichert
+* Klick auf **„Bestätigung“** erstellt eine Zusammenfassung in der Konsole
+* danach wird die Benutzeroberfläche mit den neuen Inventarwerten neu gezeichnet
+* Das Zustandsdiagramm muss mit den neuen Funktionalitäten aktualisiert werden. Die Zustände, Übergänge und Abläufe müssen ebenfalls dokumentiert werden.
+* Achtet darauf, die Zustandsübergänge korrekt zu kontrollieren. Es darf nicht möglich sein, vom Bestellungszustand direkt in den Inventarzustand zu wechseln – und umgekehrt.
+
+---
+
+## Tipps
+
+* Verarbeitet immer nur **eine Bestellung auf einmal**
+* Speichert den Index der aktuellen Bestellung
+* Erstellt eine Kopie der Bestellung, bevor ihr sie verändert
+* Achtet darauf, dass Inventarwerte nicht negativ werden
+* Trennt die Logik klar:
+
+  * Bestellung laden
+  * Bestellung anzeigen
+  * Bestellung bearbeiten
+  * Bestellung bestätigen
+  * Oberfläche aktualisieren
+
 # Schritt 3 - Erste Funktionalität: Inventar aktualisieren
 
 ## Ziel
