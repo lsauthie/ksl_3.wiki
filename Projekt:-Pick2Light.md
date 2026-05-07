@@ -14,7 +14,7 @@ Die Bestellungen werden vom Lehrer bereitgestellt. Sie haben die Form einer **Li
 #Angaben von Lehrer
 produkten = ['Candies', 'Drinks', 'Chips', 'Chocolate', 'News', 'Eletronic']
 inventare = [5,6,7,8,9,10]
-bestellungen = [[3,2,1,0,0,0],[0,0,0,5,0,0]]
+bestellungen = [[3,2,1,0,0,0],[0,0,0,5,0,0]] #2 Bestellungen werden bearbeitet
 ```
 ---
 
@@ -24,23 +24,9 @@ Eine Bestellung enthält für jedes Produkt die Anzahl der Einheiten, die in die
 
 Die Bestellungen werden **eine nach der anderen** verarbeitet.
 
-Dafür muss das Programm speichern, welche Bestellung zuletzt bearbeitet wurde. Dies kann zum Beispiel mit einer globalen Variable gemacht werden, die den aktuellen Index in der Bestellliste speichert.
+Dafür muss das Programm speichern, welche Bestellung zuletzt bearbeitet wurde. Dies kann zum Beispiel mit einer **globalen Variable** gemacht werden, die den aktuellen Index in der Bestellliste speichert.
 
 Wenn der Benutzer auf **„Bestellung“** klickt, wird die nächste Bestellung geladen. Beachtet auch den Fall, wenn alle Bestellungen bereits verarbeitet wurden.
-
----
-
-## Lernziele
-
-Nach dieser Etappe sollt ihr:
-
-* eine Bestellung aus einer Liste laden können
-* eine Bestellung auf der Benutzeroberfläche anzeigen
-* mit Kopien von Listen arbeiten
-* Inventarwerte während der Bearbeitung aktualisieren
-* den Fortschritt einer Bestellung verwalten
-* eine Zusammenfassung der Bestellung in der Konsole ausgeben
-* die Benutzeroberfläche nach der Bestätigung neu zeichnen
 
 ---
 
@@ -53,6 +39,9 @@ Wenn der Benutzer auf **„Bestellung“** klickt:
 * wird die nächste Bestellung geladen
 * die Bestellung wird auf der Benutzeroberfläche angezeigt
 * der Operator sieht für jedes Produkt, wie viele Einheiten in die Bestellung aufgenommen werden sollen
+
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/58519c0f-1e04-4197-93cc-d03a49e8eb8f" />
+
 
 👉 Empfehlung:
 
@@ -70,11 +59,14 @@ Dabei gilt:
 
 * Klick auf den **roten Button** → ein Produkt wird gepickt (-1)
 * Klick auf den **grünen Button** → ein Produkt wird zurückgelegt (+1)
+* Wenn ein Produkt gepickt wird, erscheint eine Informationszeile.
 
 Ich empfehle euch, direkt mit den Daten zu arbeiten:
 
 * Wenn ein Produkt gepickt wird, wird der Inventarwert reduziert
 * Gleichzeitig wird die noch zu pickende Menge in der Bestellung reduziert
+
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/f7933a33-d33e-4b26-8c69-39153485f460" />
 
 👉 Wichtig:
 
@@ -106,6 +98,8 @@ Wenn der Operator mit der Bestellung fertig ist und auf **„Bestätigung“** k
 * es wird angezeigt, wie viele Produkte tatsächlich geliefert wurden
 * die Bestellung gilt als abgeschlossen
 * die nächste Bestellung kann später geladen werden
+
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/e2149bc4-8fb0-4c96-9d45-8a44699d028f" />
 
 Nach der Bestätigung muss die gesamte Benutzeroberfläche neu gezeichnet werden, weil sich die Inventarwerte verändert haben. Dasselbe Prinzip wie in Teil 3 der Inventarverwaltung. Die Funktion sollte deshalb wiederverwendet werden können.
 
