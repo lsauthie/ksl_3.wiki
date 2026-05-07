@@ -47,7 +47,7 @@ Wenn der Benutzer auf **„Bestellung“** klickt:
 
 Erstellt eine eigene Funktion, um die Bestellinformationen auf der Oberfläche anzuzeigen.
 
-Ab diesem Punkt ist es auch sinnvoll, eine allgemeine Funktion zu haben, mit der ihr Textinformationen auf die Benutzeroberfläche schreiben könnt.
+Ab diesem Punkt ist es auch sinnvoll, eine allgemeine Funktion (sieh das Beispiel unten) zu haben, mit der ihr Textinformationen auf die Benutzeroberfläche schreiben könnt.
 
 ---
 
@@ -135,6 +135,49 @@ Implementiert die Verwaltung von Bestellungen:
   * Bestellung bearbeiten
   * Bestellung bestätigen
   * Oberfläche aktualisieren
+
+---
+
+### Schreib Funktion
+
+Diese Funktion ermöglicht es, Textinformationen in das Feld eines Produkts einzufügen.
+
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/2493e6ab-6e57-4e40-bf67-acb5d183afae" />
+
+
+```python
+txt_line = [] #Enthält die Position des zuletzt geschriebenen Textes für jedes Produkt.
+
+#Initialisiert txt_line mit 0 - Diese Funktion wird jedes Mal aufgerufen, wenn die Benutzeroberfläche gezeichnet wird.
+def txt_line_init():
+    global txt_line
+    
+    txt_line = []
+    
+    for i in produkten: #Produkten = Liste von Produkten
+        txt_line.append(0)
+
+#Der Text wird an einer bestimmten Position geschrieben.
+def schreib_text(koordinaten, text, color="black"):
+    x,y = koordinaten
+    line = 12 #Abstand zwischen zwei Zeilen
+    
+    l_line = txt_line[aufstellung_position.index(koordinaten)]
+    
+    pencolor(color)
+    
+    text_y = y + aufstellung_grosse * 0.9 - l_line #aufstellung_grosse -> Es handelt sich um die Größe des Quadrats eines Produkts.
+    
+    goto(x+10, text_y) #Turtle Befehl
+    
+    if text_y > y:
+        write(text)
+    else:
+        print("Der Text ragt über den Rand hinaus.")
+        
+    txt_line[aufstellung_position.index(koordinaten)] = l_line + line #Speichert die neue Position von Text
+
+```
 
 # Schritt 3 - Erste Funktionalität: Inventar aktualisieren
 
