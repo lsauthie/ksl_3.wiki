@@ -179,7 +179,7 @@ def schreib_text(koordinaten, text, color="black"):
 
 ```
 
-# Schritt 3 - Erste Funktionalität: Inventar aktualisieren (Deadline: 29.05.2026 inkl.)
+# Schritt 3 - Erste Funktionalität: Inventar aktualisieren (Deadline: 12.06.2026 inkl.)
 
 ## Ziel
 
