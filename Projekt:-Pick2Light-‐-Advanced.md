@@ -56,5 +56,6 @@ Beispiel:
         "Birne": 4
     }
 ]
+```
 
 Mehr Informationen: https://www.json.org/json-de.html
