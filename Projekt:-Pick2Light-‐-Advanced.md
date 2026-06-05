@@ -1,4 +1,4 @@
-# Zusatzaufgabe für fortgeschrittene Schülerinnen und Schüler
+# Zusatzaufgabe
 
 ## Bestellungen aus einem File
 
