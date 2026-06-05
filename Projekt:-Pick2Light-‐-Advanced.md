@@ -34,3 +34,27 @@ data.txt
 Geht davon aus, dass die Datei jedes Mal neu eingelesen wird, wenn eine Bestellung geladen wird. Die Datei kann dabei mehrere Bestellungen enthalten.
 
 Ziel ist es, euren Code so anzupassen, dass die Bestellungen aus einer Datei geladen werden. Verwendet dafür eine Funktion, damit die Quelle der Informationen später einfach ausgetauscht werden kann.
+
+## Was ist JSON?
+
+JSON (*JavaScript Object Notation*) ist ein weit verbreitetes Format zum Speichern und Austauschen von Daten. Es wird von vielen Programmiersprachen unterstützt und häufig verwendet, um Informationen aus Dateien, Datenbanken oder Webdiensten zu laden.
+
+JSON speichert Daten in einer strukturierten Form aus Listen und Schlüssel-Wert-Paaren. Dadurch können Informationen einfach gelesen und verarbeitet werden.
+
+Beispiel:
+
+```json
+[
+    {
+        "Apfel": 3,
+        "Banane": 1,
+        "Birne": 2
+    },
+    {
+        "Apfel": 1,
+        "Banane": 0,
+        "Birne": 4
+    }
+]
+
+Mehr Informationen: https://www.json.org/json-de.html
