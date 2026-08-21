@@ -863,6 +863,7 @@ for i in range(6):
 ```
 
 -->
+
 # Lektion 2 - turtle basics
 ## Aufgabe 2.1
 1. Zeichne mit der Turtle ein Quadrat mit der Seitenlänge 200 Pixeln.
@@ -880,6 +881,7 @@ an, dass der Dachgiebel einen rechten Winkel macht.
 <img width="193" height="190" alt="image" src="https://github.com/user-attachments/assets/e2e025bb-ff26-4f00-bf5d-1936f8feb15f" />
 <img width="183" height="269" alt="image" src="https://github.com/user-attachments/assets/73003dec-1b2d-4641-a929-33dd5ab50b5f" />
 <img width="190" height="178" alt="image" src="https://github.com/user-attachments/assets/d12bafdd-c5c4-4d3f-98d7-a28706ebe279" />
+
 <!--
 ```python
 from turtle import *
@@ -978,6 +980,7 @@ fd(120)
 rt(180-45)
 fd(169.705)
 ```-->
+
 ## Aufgabe 2.2
 Probiere mal das Haus hier zu zeichnen.
 <img width="202" height="330" alt="image" src="https://github.com/user-attachments/assets/5c2fd947-c309-45c3-aff9-34c8644ce5df" />
